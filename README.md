@@ -18,10 +18,10 @@ This project measures the impact and finds where to act first.
 ## SQL files
 | File | What it answers |
 |---|---|
-| sql/late_vs_ontime_one_star_rate.sql | Are late orders more likely to get one star? |
-| sql/Revenue_by_Delivery_Status.sql | How much revenue is on late orders? |
-| sql/Repeat_Purchase_by_First_Order_Exp.sql | Do customers return after a late first order? |
-| sql/late_rate_by_state.sql | Which states have the highest late rates? |
+| late_vs_ontime_one_star_rate.sql | Are late orders more likely to get one star? |
+| Revenue_by_Delivery_Status.sql | How much revenue is on late orders? |
+| Repeat_Purchase_by_First_Order_Exp.sql | Do customers return after a late first order? |
+| late_rate_by_state.sql | Which states have the highest late rates? |
 
 ## How I did it
 - Tools: Microsoft SQL Server (T-SQL)
