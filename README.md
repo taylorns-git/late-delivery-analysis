@@ -11,9 +11,11 @@ This project measures the impact and finds where to act first.
 - **Repeat purchases:** 2.5% of customers with a late first order ordered again, vs. 3.0% with an on-time one.
 
 ## My recommendation
+![Late orders got one star about 8 times as often as on-time orders](one_star_chart.png)
 1. **Start with Rio de Janeiro.** Its late rate is well above the 6.8% overall rate, and it has 23% of all late orders.
 2. **Review delivery estimates and shipping in the highest-rate states,** starting with AL and Maranhão (MA, 17.4%).
 3. **Test early delay notices** to customers, and measure whether one-star reviews fall.
+
 
 ## SQL files
 | File | What it answers |
